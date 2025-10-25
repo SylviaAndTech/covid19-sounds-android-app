@@ -167,7 +167,7 @@ public class DailySurveyQuestionGroup extends QuestionGroup {
 
             //System.out.println(q.getAnswer());
         }
-        String versionName = uk.ac.cam.cl.covid19sounds.BuildConfig.VERSION_NAME;
+        String versionName = "1.0";//uk.ac.cam.cl.covid19sounds.BuildConfig.VERSION_NAME;
         json.put(DataConstants.APP_VERSION, versionName);
         //write json to a log file
         DataFileWriter.log(json.toString().concat("\n"), DataFileWriter.FileNames.DAILY_SURVEYS, context);
